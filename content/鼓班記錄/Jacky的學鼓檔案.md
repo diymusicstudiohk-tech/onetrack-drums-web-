@@ -18,7 +18,9 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-11-28]**
-> 待輸入
+> 
+> source: 愛は衝動-trimmed_2026-11-21_11-29.drumscore
+> today tried 0.8-0.85x till bar 118 (end of bridge)
 >
 
 > [!NOTE] **[2026-11-21]**

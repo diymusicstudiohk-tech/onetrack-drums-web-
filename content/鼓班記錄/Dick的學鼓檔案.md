@@ -14,7 +14,10 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-11-28]**
-> 待輸入
+>drumscore:justin bieber baby - dick
+>today tried 0.7x , updated ver
+>
+>source: 070x justin bieber baby - full song -updated .mov
 >
 
 > [!NOTE] **[2026-11-21]**
