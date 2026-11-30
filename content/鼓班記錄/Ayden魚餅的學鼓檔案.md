@@ -16,8 +16,14 @@
 ***課堂記錄（堂數歸屬待確認）***
 
 > [!NOTE] **[2026-11-29]**
-> 待輸入
->
+> 
+> source: Alive - Trinity Grade 5 Drums (A4).pdf
+> drumscore: alive
+> 
+> 今日試學校樂隊訓練  Grade 5 - Alive ，0.9x 去到 bar 24
+> 
+> drumscore 內容要再 verify with pdf
+> 
 
 ---
 

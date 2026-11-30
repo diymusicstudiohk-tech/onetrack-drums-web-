@@ -19,7 +19,11 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-11-29]**
-> 待輸入
+> 
+> sourcE: 
+> 練single stroke 勁快 ，12下 或 3 x 3下 (RLR) for Don’t look back in anger fills
+> 
+> today covered jor "don't look back in anger" 0.9x-1x , 六連音和 32 分 fil not stable
 >
 
 > [!NOTE] **[2026-11-22]**
