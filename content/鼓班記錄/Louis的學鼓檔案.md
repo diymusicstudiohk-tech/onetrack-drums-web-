@@ -17,7 +17,8 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-01]**
-> 待輸入
+> source: full song with my demo 我的生命獻給祢.mp4
+> tride 0.8-0.9x till bridge ends, after bridge just tried 
 
 > [!NOTE] **[2026-11-24]**
 > 
