@@ -14,8 +14,7 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-03]**
-> 待輸入
-
+> 某某，今日試咗由 bar 10 to ends , 0.8x not stable ，bar 1-10 整咗未試
 > [!NOTE] **[2026-11-26]**
 > source: 070x- 2nd C till ends - 某某 .mov
 > 今日爭bridge 未 tried 0.7x
