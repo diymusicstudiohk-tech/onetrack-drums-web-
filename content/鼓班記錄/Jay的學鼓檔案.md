@@ -1,4 +1,4 @@
-> [!TIP] [Remark: ]
+ > [!TIP] [Remark: ]
 - [[../Onetrack Studio 預約上課時間表（自動更新）|點擊查看時間表]]
 
 ---
@@ -17,7 +17,9 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-04]**
-> 待輸入
+> 
+> source: 0.7x - 1st C to Bridge ends-為何嚴重到這樣.mov
+> today tried 0.7x 
 > 
 
 > [!NOTE] **[2026-11-22]**

@@ -26,7 +26,13 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-04]**
-> 待輸入
+> 
+> sourcE:070x-085x to 1st MB 主的喜樂是我力量.mov
+> reference: 主的喜樂是我力量 live ver. 鼓譜.pages
+> 
+> 今日 tried 0.7 to 0.93x till 1st MB , chorus pattern 攝snare not stable
+> 
+> 用 中指無名指尾指 握棍法
 > 
 
 > [!NOTE] **[2026-11-25]**
