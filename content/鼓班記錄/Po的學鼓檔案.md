@@ -18,7 +18,11 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-05]**
-> 待輸入
+> 
+>   source: 戀-po ver_2026-11-14_10-27.drumscore
+>  source: 075x 戀 - full song .mov
+>  
+>  today tried full song 0.75x, last Outro just tried main pattern not OK
 >
 
 > [!NOTE] **[2026-11-14]**
