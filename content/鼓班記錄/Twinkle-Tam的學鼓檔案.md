@@ -64,7 +64,8 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-05]**
-> source: 
+> drumscore: 7th and 42nd p2 practice  
+> 今日 打 0.7x 全首 Grade 5 的 7th and 42nd
 >
 
 > [!QUOTE] ***購買記錄***

@@ -15,6 +15,13 @@
 
 ***課堂記錄（堂數歸屬待確認）***
 
+> [!NOTE] **[2026-12-06]**
+> 
+> source: 
+> 
+> 待輸入
+> 
+
 > [!NOTE] **[2026-11-29]**
 > 
 > source: Alive - Trinity Grade 5 Drums (A4).pdf
