@@ -26,10 +26,19 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-10]**
-> 待輸入
+> 
+> 今日cover 咗建殿者的呼聲 全首原速 
+> 
+> source: /Users/benzonkpchan/.gemini/antigravity/scratch/drum-sheet-ye3JKgwApcU/Wake_Live_Hillsong_Young_and_Free_Drum_Sheet_A4.pdf
+> 
+> drumscore 做到首歌 1st C 
+> 
+> 
 
 > [!NOTE] **[2026-12-03]**
-> 待輸入
+>  source: 下半部 full with my demo - 建殿者的呼聲 alice-kwok.mp4
+>  試打咗 下半部 0.8-0.9x 
+>  
 
 > [!NOTE] **[2026-11-25]**
 > source: 下半部 full with my demo - 建殿者的呼聲 alice-kwok.mp4
