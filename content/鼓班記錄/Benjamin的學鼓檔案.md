@@ -41,7 +41,9 @@ Grade 5 song choices :
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-09]**
-> 待輸入
+> sourcE: NO DRUMS - benjamin new 5 songs with 7th and 42nd.mp4  
+> today tried 1x 新五首 Grade 5 songs，下堂直接一上堂就拍片然後review 打錯d 咩
+
 
 > [!NOTE] **[2026-12-02]**
 >sourcE: NO DRUMS - benjamin new 5 songs with 7th and 42nd.mp4  
