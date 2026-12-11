@@ -23,6 +23,9 @@
 >
 > **7. Grade 5 canned heat**
 > `[2026-09-04]`
+> 
+> 8. grade 5 7th and 42nd
+> 
 >
  
 
@@ -40,7 +43,9 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-11]**
-> 待輸入
+> 
+> drumscore: Grade 5- tiberius
+> today tried 新一首 Grade 5 - tiberius , 0.7x 去到 bar 24
 
 > [!QUOTE] ***購買記錄***
 > 2026-12-11 - 已購買堂數：8堂；有效期至 2027-04-02（receipt 顯示 transfer on 2026-12-03）
