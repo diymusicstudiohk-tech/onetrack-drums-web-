@@ -37,10 +37,14 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-11]**
-> 待輸入
+> 
+> source: NO DRUMS - benjamin new 5 songs with 7th and 42nd (1).mp4
+> 	今日開始 0.8x ，打到第三首 要溫番 d fills 
+> 
 
 > [!NOTE] **[2026-11-27]**
-> 待輸入
+> source: NO DRUMS - benjamin new 5 songs with 7th and 42nd (1).mp4
+> 開始 五首歌咁打 0.8x 
 
 > [!NOTE] **[2026-11-06]**
 > source: Grade 5 five songs with 7th and 42nd.mp4
