@@ -19,7 +19,12 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-12]**
-> 待輸入
+> 
+> source: catch my breath 
+> source: catch my breath fill practice 
+> 
+> today tried 0.9x full song - catch my breath .mov
+> 
 
 > [!NOTE] **[2026-12-04]**
 > 
