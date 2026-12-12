@@ -18,7 +18,14 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-12]**
-> 待輸入
+> 
+> source: 戀outro pattern practice 02.mov
+> source: 戀outro pattern practice 01.mov
+> 
+> 
+> 
+
+
 
 > [!NOTE] **[2026-12-05]**
 > 
