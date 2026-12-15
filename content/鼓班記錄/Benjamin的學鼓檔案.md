@@ -33,12 +33,15 @@ Grade 5 song choices :
 > 3_  2026-11-25
 > 4_  2026-12-02
 > 5_  2026-12-09
-> 6_
+> 6_  2026-12-15
 > 7_
 > 8_
 >
 
 ***課堂記錄***
+
+> [!NOTE] **[2026-12-15]**
+> 待輸入
 
 > [!NOTE] **[2026-12-09]**
 > sourcE: NO DRUMS - benjamin new 5 songs with 7th and 42nd.mp4  
