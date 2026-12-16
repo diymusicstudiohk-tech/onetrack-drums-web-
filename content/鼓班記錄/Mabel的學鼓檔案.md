@@ -22,17 +22,22 @@
 > 4_  2026-11-04
 > 5_  2026-11-18
 > 6_  2026-12-02
-> 7_
+> 7_  2026-12-16
 > 8_
 >
 
 ***課堂記錄***
+
+> [!NOTE] **[2026-12-16]**
+> 待輸入
+>
+
 > [!NOTE] **[2026-12-02]**
 > source： 待輸入
 > 上課內容：喺網上有兩個版本：
-
-1. 用返 live worship 嘅錄音，跟住自己砌個簡化版嘅 pattern
-2. 佢 original 用 AI transcribe 嘅譜
+> 
+> 1. 用返 live worship 嘅錄音，跟住自己砌個簡化版嘅 pattern
+> 2. 佢 original 用 AI transcribe 嘅譜
 
 > [!NOTE] **[2026-11-18]**
 > source： full song 我是憤怒 (153).mp4
