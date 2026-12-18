@@ -14,7 +14,8 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-12]**
-> 待輸入
+> drumscore:justin bieber baby - dick
+>today tried 0.8x , updated ver
 >
 
 > [!NOTE] **[2026-11-28]**
