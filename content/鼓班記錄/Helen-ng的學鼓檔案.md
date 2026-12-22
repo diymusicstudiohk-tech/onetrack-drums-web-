@@ -13,7 +13,9 @@
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-22]**
-> 上課內容待輸入
+> drumscore: (簡化) Oasis - Champagne Supernova
+> 
+> tried 0.7x till Last B2
 >
 
 > [!QUOTE] ***購買記錄***
