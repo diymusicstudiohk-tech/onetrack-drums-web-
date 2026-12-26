@@ -1,4 +1,4 @@
-
+ 
 - [[../Onetrack Studio 預約上課時間表（自動更新）|點擊查看時間表]]
 > [!TIP] [Remark: ]
 
@@ -6,17 +6,28 @@
 
 > [!WARNING] ***上課日期與剩餘堂數：***
 > 1_  2026-12-26
-> （上期已用完，今堂所屬套票及剩餘堂數待確認）
+> 2_
+> 3_
+> 4_
+> 5_
+> 6_
+> 7_
+> 8_
 >
 
 ***課堂記錄***
 
 > [!NOTE] **[2026-12-26]**
-> 待輸入
->
+> 
+> 今日開 .drumscore: RADWIMPS - 君と羊と青  [Official Live Video from  "RADWIMPS 絶体延命ツアー"] (copy)
+> 
+> 要參考本機pdf:/Users/benzonkpchan/Downloads/RADWIMPS - 君と羊と青  [Official Live Video from  _RADWIMPS 絶体延命ツアー_] (鼓譜.pdf
+> 
 
 > [!QUOTE] ***購買記錄***
-> 待確認
+> 在 2026-12-26 已購買8堂，有效期至 2027-04-17
+> 已付 HK$2,240
+> ![[鼓班記錄/attachments/IMG_8376.PNG]]
 
 ---
 
