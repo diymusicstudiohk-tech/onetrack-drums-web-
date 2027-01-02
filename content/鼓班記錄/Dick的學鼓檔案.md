@@ -5,18 +5,29 @@
 
 > [!WARNING] ***上課日期與剩餘堂數：***
 > 1_  2026-12-19
-> 2_
+> 2_  2027-01-02
 > 3_
 > 4_
 >
 
 ***課堂記錄***
 
-> [!NOTE] **[2026-12-19]**
+> [!NOTE] **[2027-01-02]**
 > 待輸入
+>
+
+> [!NOTE] **[2026-12-19]**
+> 
+> 今日完成咗 085x justin beiberr - baby cover
+> 
+> next: dua lipa - training session 
+> youtube cover :https://www.youtube.com/watch?v=IHpImtT9EIY
+> oringinal: https://www.youtube.com/watch?v=QD32pPNQISA
+> 
 
 > [!QUOTE] ***購買記錄***
 > 2026-12-18 - 已購買堂數：4堂；有效期至 2027-02-12（已付 HK$1,200，轉數快）
+> ![[鼓班記錄/attachments/Dick-Receipt-2026-12-18.jpg]]
 
 ---
 
